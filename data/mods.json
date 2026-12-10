@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:10:00.703Z",
+ "updated": "2026-12-10T06:49:20.469Z",
  "pick": {
   "id": "kerosene",
   "day": "2026-12-10",
@@ -100,7 +100,7 @@
     "lead": "Turn GTA VI Story Mode into a seamless 2, 3, or 4-player co-op experience — locally or online via Parsec. Created by @vyksav",
     "image": "https://raw.githubusercontent.com/vyksav/4PlayersCoop/main/docs/GTAVI-Coop-Image1.jpg",
     "avatar": "https://avatars.githubusercontent.com/u/266433480?v=4",
-    "stars": 12,
+    "stars": 16,
     "forks": 0,
     "pushedAt": "2026-12-09T22:45:43Z",
     "createdAt": "2026-12-09T22:40:30Z",
@@ -137,7 +137,7 @@
     "lead": "AI NPCs for GTA VI story mode. Talk to anyone in Vice City by typing or with your microphone, and they answer out loud, remember you, text you, come over and get on with their own lives.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/24349974?v=4",
-    "stars": 2,
+    "stars": 3,
     "forks": 1,
     "pushedAt": "2026-12-10T01:44:28Z",
     "createdAt": "2026-12-10T01:33:30Z",
@@ -782,7 +782,7 @@
     "avatar": "https://avatars.githubusercontent.com/u/83509294?v=4",
     "stars": 3,
     "forks": 0,
-    "pushedAt": "2026-12-10T05:56:32Z",
+    "pushedAt": "2026-12-10T06:36:05Z",
     "createdAt": "2026-12-09T17:10:07Z",
     "licence": "MPL-2.0",
     "language": "Rust",
@@ -828,7 +828,7 @@
     "avatar": "https://avatars.githubusercontent.com/u/367114284?v=4",
     "stars": 5,
     "forks": 0,
-    "pushedAt": "2026-12-10T04:13:11Z",
+    "pushedAt": "2026-12-10T06:43:08Z",
     "createdAt": "2026-12-09T19:34:29Z",
     "licence": "GPL-3.0",
     "language": "HLSL",
@@ -1399,7 +1399,7 @@
     "avatar": "https://avatars.githubusercontent.com/u/60386439?v=4",
     "stars": 50,
     "forks": 6,
-    "pushedAt": "2026-12-10T05:30:36Z",
+    "pushedAt": "2026-12-10T06:42:14Z",
     "createdAt": "2026-12-06T03:01:55Z",
     "licence": "MIT",
     "language": "C#",
@@ -1445,7 +1445,7 @@
     "lead": "A lightweight, beginner-friendly Windows & Linux (Beta) desktop launcher for Androtim/MiniXS built with Tauri v2, Rust, and React/TypeScript.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/143963999?v=4",
-    "stars": 24,
+    "stars": 26,
     "forks": 4,
     "pushedAt": "2026-12-10T00:48:26Z",
     "createdAt": "2026-12-01T11:38:02Z",
@@ -1459,8 +1459,8 @@
      "at": "2026-12-10T00:54:54Z"
     }
    },
-   "trending": 12,
-   "today": 4,
+   "trending": 14,
+   "today": 6,
    "stale": false
   },
   {
@@ -1508,7 +1508,7 @@
     "lead": "A story-mode menu for GTA VI (Xbox Series build 1.0.2.1) running under VIctory, foxhound, darner, larp (listed as CNF, including forks of it such as GIMZZY's build, larp-amd and Nerr), Ocean Drive or Vodka, built on the ViceHook SDK. Offline only.",
     "image": "https://github.com/user-attachments/assets/b0f86cd1-7500-45b1-8f2f-5f3111240581",
     "avatar": "https://avatars.githubusercontent.com/u/196281844?v=4",
-    "stars": 302,
+    "stars": 305,
     "forks": 33,
     "pushedAt": "2026-12-09T21:35:03Z",
     "createdAt": "2026-12-03T21:40:03Z",
@@ -1529,8 +1529,8 @@
      "at": "2026-12-09T21:35:06Z"
     }
    },
-   "trending": 112,
-   "today": 29,
+   "trending": 115,
+   "today": 32,
    "stale": false
   },
   {
@@ -1581,8 +1581,8 @@
     "lead": "☕ BUY ME A COFFEE You can buy me a coffee to support and develop Americas Launcher. Remember, the Launcher is free and will always remain free!",
     "image": "https://raw.githubusercontent.com/isaac-btw/AmericasLauncher/main/docs/images/home-view.png",
     "avatar": "https://avatars.githubusercontent.com/u/350540076?v=4",
-    "stars": 2822,
-    "forks": 229,
+    "stars": 2825,
+    "forks": 230,
     "pushedAt": "2026-12-10T01:40:50Z",
     "createdAt": "2026-11-25T11:02:41Z",
     "licence": "GPL-3.0",
@@ -1600,8 +1600,8 @@
      "at": "2026-12-10T01:40:51Z"
     }
    },
-   "trending": 195,
-   "today": 38,
+   "trending": 198,
+   "today": 41,
    "stale": false
   },
   {
@@ -1640,9 +1640,9 @@
     "lead": "An in-game character editor for GTA VI. Press F5 and reshape the character you play: body sliders with the game's own names, size, bounce, clothes fit, skin tone, the game's own hair, makeup, tattoos, clothes and jewellery, or the whole look of another adult…",
     "image": "https://raw.githubusercontent.com/Modmee/modmee-character-editor/main/assets/banner.png",
     "avatar": "https://avatars.githubusercontent.com/u/366340173?v=4",
-    "stars": 26,
+    "stars": 27,
     "forks": 1,
-    "pushedAt": "2026-12-10T05:21:25Z",
+    "pushedAt": "2026-12-10T06:23:40Z",
     "createdAt": "2026-12-08T05:02:25Z",
     "licence": "GPL-3.0",
     "language": "C++",
@@ -1657,12 +1657,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v0.25.2",
-     "at": "2026-12-10T05:21:26Z"
+     "tag": "v0.25.3",
+     "at": "2026-12-10T06:23:40Z"
     }
    },
-   "trending": 22,
-   "today": 6,
+   "trending": 23,
+   "today": 7,
    "stale": false
   },
   {
@@ -1715,7 +1715,7 @@
     "lead": "A modular DirectX 12 trainer, overlay, and 1:1 shared-world co-op mod menu for Windows.",
     "image": "https://raw.githubusercontent.com/joeplenty/menyoo-dx12/main/docs/screenshots/ui_01_overview.png",
     "avatar": "https://avatars.githubusercontent.com/u/60745560?v=4",
-    "stars": 245,
+    "stars": 246,
     "forks": 25,
     "pushedAt": "2026-12-10T04:52:28Z",
     "createdAt": "2026-11-28T00:22:47Z",
@@ -1736,8 +1736,8 @@
      "at": "2026-12-10T04:53:02Z"
     }
    },
-   "trending": 74,
-   "today": 16,
+   "trending": 75,
+   "today": 17,
    "stale": false
   },
   {
@@ -1820,10 +1820,10 @@
    "2026-12-10": 0
   },
   "4-players-co-op": {
-   "2026-12-10": 12
+   "2026-12-10": 16
   },
   "vicenet": {
-   "2026-12-10": 2
+   "2026-12-10": 3
   },
   "fp-drivecam": {
    "2026-12-10": 1
@@ -1938,27 +1938,27 @@
   "minixs-launcher": {
    "2026-12-08": 12,
    "2026-12-09": 20,
-   "2026-12-10": 24
+   "2026-12-10": 26
   },
   "kerosene": {
    "2026-12-08": 190,
    "2026-12-09": 273,
-   "2026-12-10": 302
+   "2026-12-10": 305
   },
   "americaslauncher": {
    "2026-12-08": 2627,
    "2026-12-09": 2784,
-   "2026-12-10": 2822
+   "2026-12-10": 2825
   },
   "modmee-character-editor": {
    "2026-12-08": 4,
    "2026-12-09": 20,
-   "2026-12-10": 26
+   "2026-12-10": 27
   },
   "menyoo-dx12": {
    "2026-12-08": 171,
    "2026-12-09": 229,
-   "2026-12-10": 245
+   "2026-12-10": 246
   },
   "vise": {
    "2026-12-08": 108,
